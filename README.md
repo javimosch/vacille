@@ -7,7 +7,11 @@ protect themselves as they fall and get up again. A C++ extension that drives yo
 
 ## Download
 
-No release is published yet.
+[Latest release](https://github.com/javimosch/vacille/releases/latest): Godot 4.5 or newer (tried on 4.7.2), Linux x86_64,
+glibc 2.34 or newer. No Windows or macOS build yet.
+
+Unzip it into your project so you get `addons/vacille/`, then follow `addons/vacille/README.md` for the
+physics settings it needs (Jolt at 120 Hz).
 
 ## Licence
 
