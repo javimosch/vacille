@@ -3,7 +3,9 @@
 Active ragdolls for Godot 4: humanoid characters that keep their balance, step to catch themselves,
 protect themselves as they fall and get up again. A C++ extension that drives your own rigged character.
 
-**Free for noncommercial use. Commercial use needs a licence: javi@intrane.fr** ([intrane.fr](https://intrane.fr))
+**Free for noncommercial use. Commercial use needs a licence: javi@intrane.fr**
+
+Part of [Machin Technologies](https://machin-technologies.intrane.fr).
 
 ## Download
 
