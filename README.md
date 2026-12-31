@@ -3,6 +3,8 @@
 Active ragdolls for Godot 4: humanoid characters that keep their balance, step to catch themselves,
 protect themselves as they fall and get up again. A C++ extension that drives your own rigged character.
 
+From 0.3.0, dismemberment is there as an opt-in, off by default: arms, legs and the head, with bleeding and a tourniquet.
+
 **Free for noncommercial use. Commercial use needs a licence: javi@intrane.fr**
 
 Part of [Machin Technologies](https://machin-technologies.intrane.fr).
